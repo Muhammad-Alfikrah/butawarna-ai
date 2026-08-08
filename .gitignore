@@ -1,0 +1,19 @@
+# Environment variables - JANGAN di-commit!
+.env
+
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Model files (besar, generate ulang saja)
+ml/model.pkl
+ml/label_names.pkl
+ml/dataset/
+
+# Streamlit cache
+.streamlit/secrets.toml
